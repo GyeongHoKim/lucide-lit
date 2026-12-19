@@ -2,10 +2,10 @@ export const ICONS = [
   { id: 'camera', label: 'Camera', tag: 'lucide-camera', importName: 'Camera' },
   { id: 'search', label: 'Search', tag: 'lucide-search', importName: 'Search' },
   {
-    id: 'circle-alert',
-    label: 'CircleAlert',
-    tag: 'lucide-circle-alert',
-    importName: 'CircleAlert',
+    id: 'circle-exclamation-point',
+    label: 'CircleExclamationPoint',
+    tag: 'lucide-circle-exclamation-point',
+    importName: 'CircleExclamationPoint',
   },
   {
     id: 'panel-left-open',

@@ -4,7 +4,7 @@ Lucide icons as Lit custom elements.
 
 Each icon is registered as a web component, so you can use Lucide icons in Lit
 templates as regular HTML tags such as `<lucide-camera>`,
-`<lucide-circle-alert>`, and `<lucide-search>`.
+`<lucide-circle-exclamation-point>`, and `<lucide-search>`.
 
 Try the interactive demo: https://gyeonghokim.github.io/lucide-lit/
 
@@ -72,7 +72,7 @@ Lucide icon component names map to kebab-case custom element tags:
 | Import name | Custom element |
 | --- | --- |
 | `Camera` | `<lucide-camera>` |
-| `CircleAlert` | `<lucide-circle-alert>` |
+| `CircleExclamationPoint` | `<lucide-circle-exclamation-point>` |
 | `PanelLeftOpen` | `<lucide-panel-left-open>` |
 | `AArrowDown` | `<lucide-a-arrow-down>` |
 | `ArrowUp10` | `<lucide-arrow-up-1-0>` |
@@ -83,6 +83,16 @@ The tag name is always `lucide-` followed by the Lucide slug, which is also the
 
 Browse the available icon names in the Lucide icon directory:
 https://lucide.dev/icons
+
+### Renamed icons
+
+When Lucide renames an icon, the old name keeps working. For example, Lucide
+renamed `circle-alert` to `circle-exclamation-point`, and both
+`@gyeonghokim/lucide-lit/icons/circle-alert` (`<lucide-circle-alert>`) and
+`@gyeonghokim/lucide-lit/icons/circle-exclamation-point`
+(`<lucide-circle-exclamation-point>`) are available. The old names are
+deprecated, so prefer the new name in new code. The list of kept names is in
+[`scripts/legacy-icon-slugs.json`](scripts/legacy-icon-slugs.json).
 
 ## Customizing icons
 

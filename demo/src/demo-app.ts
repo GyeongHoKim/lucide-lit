@@ -1,5 +1,5 @@
 import '@gyeonghokim/lucide-lit/icons/camera';
-import '@gyeonghokim/lucide-lit/icons/circle-alert';
+import '@gyeonghokim/lucide-lit/icons/circle-exclamation-point';
 import '@gyeonghokim/lucide-lit/icons/download';
 import '@gyeonghokim/lucide-lit/icons/heart';
 import '@gyeonghokim/lucide-lit/icons/palette';
