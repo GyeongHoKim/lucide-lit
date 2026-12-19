@@ -1,3 +1,13 @@
+# [1.5.0](https://github.com/GyeongHoKim/lucide-lit/compare/v1.4.0...v1.5.0) (2026-12-19)
+
+### Bug Fixes
+
+* **icons:** keep icons renamed in lucide 1.94 under their old names ([fa54fed](https://github.com/GyeongHoKim/lucide-lit/commit/fa54fed1f173fddb43608ba9f29277a6ee8d113b))
+
+### Features
+
+* **icons:** update lucide icons to v1.94.0 ([f1e46e1](https://github.com/GyeongHoKim/lucide-lit/commit/f1e46e1810ff93371c3cbeccaaa7797814acce0b))
+
 # [1.4.0](https://github.com/GyeongHoKim/lucide-lit/compare/v1.3.0...v1.4.0) (2026-10-21)
 
 
